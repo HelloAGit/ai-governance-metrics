@@ -1,0 +1,6 @@
+{
+  "name": "AI Governance Metrics",
+  "description": "AI fairness metrics, bias detection, and mitigation evaluation platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
