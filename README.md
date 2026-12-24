@@ -77,3 +77,13 @@ twine check dist/*
 ```
 
 Tagging a release (e.g., `v0.1.0`) triggers `.github/workflows/python-package.yml` to run tests, build artifacts, and publish to PyPI via trusted publishing.
+
+Before publishing, a PyPI project owner must configure a [trusted publisher](https://docs.pypi.org/trusted-publishers/adding-a-publisher/) for the existing project, or a pending publisher for a new project, with these exact values:
+
+- PyPI project name: `ai-governance-metrics`
+- Owner: `HelloAGit`
+- Repository name: `ai-governance-metrics`
+- Workflow name: `python-package.yml`
+- Environment name: `pypi`
+
+The environment name must match the publish job's GitHub environment. If PyPI reports `invalid-publisher`, check these settings on PyPI, then re-run the failed publish job. Updating the repository alone cannot configure PyPI's trusted publisher.
