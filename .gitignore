@@ -1,0 +1,18 @@
+# Python build & packaging artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/*.whl
+dist/*.tar.gz
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Node / frontend artifacts
+node_modules/
+.DS_Store
